@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftprep"
+version = "0.1.0"
+description = "Prep JSONL datasets for LLM fine-tuning / LoRA — convert between chat / instruction / completion shapes, then dedup, split, validate, filter, merge, and get token stats. Deterministic, stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["llm", "fine-tuning", "lora", "dataset", "jsonl", "chat", "instruction", "openai"]
+dependencies = []
+
+[project.scripts]
+ftprep = "ftprep.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["ftprep"]
