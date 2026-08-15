@@ -1,0 +1,74 @@
+[
+ {
+  "expect": {
+   "invalid_count": 1,
+   "problems": [
+    {
+     "index": 2,
+     "problems": [
+      "message 0 missing content",
+      "last message should be assistant, got 'user'"
+     ]
+    }
+   ],
+   "valid_count": 2
+  },
+  "inputs": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    },
+    {
+     "messages": [
+      {
+       "role": "user"
+      }
+     ]
+    }
+   ]
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "invalid_count": 0,
+   "problems": [],
+   "valid_count": 2
+  },
+  "inputs": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "completion": " Paris",
+     "prompt": "Q: capital of France?\nA:"
+    }
+   ]
+  },
+  "parameters": {}
+ }
+]

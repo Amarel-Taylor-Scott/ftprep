@@ -1,0 +1,94 @@
+[
+ {
+  "expect": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    }
+   ],
+   "removed": 1
+  },
+  "inputs": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    },
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    }
+   ]
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "records": [
+    {
+     "completion": "x",
+     "prompt": "same"
+    },
+    {
+     "completion": "z",
+     "prompt": "other"
+    }
+   ],
+   "removed": 1
+  },
+  "inputs": {
+   "records": [
+    {
+     "completion": "x",
+     "prompt": "same"
+    },
+    {
+     "completion": "y",
+     "prompt": "same"
+    },
+    {
+     "completion": "z",
+     "prompt": "other"
+    }
+   ]
+  },
+  "parameters": {
+   "key": "prompt"
+  }
+ }
+]

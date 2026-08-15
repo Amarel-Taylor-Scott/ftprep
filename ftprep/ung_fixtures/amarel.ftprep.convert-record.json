@@ -1,0 +1,70 @@
+[
+ {
+  "expect": {
+   "converted": {
+    "messages": [
+     {
+      "content": "Add\n\n2+2",
+      "role": "user"
+     },
+     {
+      "content": "4",
+      "role": "assistant"
+     }
+    ]
+   }
+  },
+  "inputs": {
+   "record": {
+    "input": "2+2",
+    "instruction": "Add",
+    "output": "4"
+   }
+  },
+  "parameters": {
+   "to": "chat"
+  }
+ },
+ {
+  "expect": {
+   "converted": {
+    "completion": "4",
+    "prompt": "Add 2+2"
+   }
+  },
+  "inputs": {
+   "record": {
+    "messages": [
+     {
+      "content": "Add 2+2",
+      "role": "user"
+     },
+     {
+      "content": "4",
+      "role": "assistant"
+     }
+    ]
+   }
+  },
+  "parameters": {
+   "to": "completion"
+  }
+ },
+ {
+  "expect": {
+   "converted": {
+    "instruction": "Q: capital of France?\nA:",
+    "output": " Paris"
+   }
+  },
+  "inputs": {
+   "record": {
+    "completion": " Paris",
+    "prompt": "Q: capital of France?\nA:"
+   }
+  },
+  "parameters": {
+   "to": "instruction"
+  }
+ }
+]

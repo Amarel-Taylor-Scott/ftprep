@@ -1,0 +1,99 @@
+[
+ {
+  "expect": {
+   "stats": {
+    "duplicates": 1,
+    "formats": {
+     "chat": 2,
+     "completion": 1,
+     "instruction": 1
+    },
+    "records": 4,
+    "roles": {
+     "assistant": 4,
+     "user": 4
+    },
+    "tokens_avg": 3.2,
+    "tokens_max": 7,
+    "tokens_p50": 2,
+    "tokens_p90": 7,
+    "tokens_total": 13
+   }
+  },
+  "inputs": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    },
+    {
+     "completion": " Paris",
+     "prompt": "Q: capital of France?\nA:"
+    },
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    }
+   ]
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "stats": {
+    "duplicates": 0,
+    "formats": {
+     "completion": 3
+    },
+    "records": 3,
+    "roles": {
+     "assistant": 3,
+     "user": 3
+    },
+    "tokens_avg": 7.0,
+    "tokens_max": 7,
+    "tokens_p50": 7,
+    "tokens_p90": 7,
+    "tokens_total": 21
+   }
+  },
+  "inputs": {
+   "records": [
+    {
+     "completion": "a0 with some more words 0",
+     "prompt": "q0"
+    },
+    {
+     "completion": "a1 with some more words 1",
+     "prompt": "q1"
+    },
+    {
+     "completion": "a2 with some more words 2",
+     "prompt": "q2"
+    }
+   ]
+  },
+  "parameters": {}
+ }
+]

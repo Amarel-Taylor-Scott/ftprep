@@ -1,0 +1,138 @@
+[
+ {
+  "expect": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    },
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    }
+   ]
+  },
+  "inputs": {
+   "record_lists": [
+    [
+     {
+      "messages": [
+       {
+        "content": "Add 2+2",
+        "role": "user"
+       },
+       {
+        "content": "4",
+        "role": "assistant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "input": "2+2",
+      "instruction": "Add",
+      "output": "4"
+     },
+     {
+      "messages": [
+       {
+        "content": "Add 2+2",
+        "role": "user"
+       },
+       {
+        "content": "4",
+        "role": "assistant"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    }
+   ]
+  },
+  "inputs": {
+   "record_lists": [
+    [
+     {
+      "messages": [
+       {
+        "content": "Add 2+2",
+        "role": "user"
+       },
+       {
+        "content": "4",
+        "role": "assistant"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "input": "2+2",
+      "instruction": "Add",
+      "output": "4"
+     },
+     {
+      "messages": [
+       {
+        "content": "Add 2+2",
+        "role": "user"
+       },
+       {
+        "content": "4",
+        "role": "assistant"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "parameters": {
+   "dedup_flag": true
+  }
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "expect": {
+   "format": "chat"
+  },
+  "inputs": {
+   "record": {
+    "messages": [
+     {
+      "content": "Add 2+2",
+      "role": "user"
+     },
+     {
+      "content": "4",
+      "role": "assistant"
+     }
+    ]
+   }
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "format": "instruction"
+  },
+  "inputs": {
+   "record": {
+    "input": "2+2",
+    "instruction": "Add",
+    "output": "4"
+   }
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "format": "completion"
+  },
+  "inputs": {
+   "record": {
+    "completion": " Paris",
+    "prompt": "Q: capital of France?\nA:"
+   }
+  },
+  "parameters": {}
+ }
+]

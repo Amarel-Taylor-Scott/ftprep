@@ -1,0 +1,96 @@
+[
+ {
+  "expect": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    }
+   ],
+   "removed": 1
+  },
+  "inputs": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    },
+    {
+     "completion": "",
+     "prompt": "hi"
+    }
+   ]
+  },
+  "parameters": {
+   "min_chars": 8
+  }
+ },
+ {
+  "expect": {
+   "records": [
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    }
+   ],
+   "removed": 2
+  },
+  "inputs": {
+   "records": [
+    {
+     "messages": [
+      {
+       "content": "Add 2+2",
+       "role": "user"
+      },
+      {
+       "content": "4",
+       "role": "assistant"
+      }
+     ]
+    },
+    {
+     "input": "2+2",
+     "instruction": "Add",
+     "output": "4"
+    },
+    {
+     "completion": " Paris",
+     "prompt": "Q: capital of France?\nA:"
+    }
+   ]
+  },
+  "parameters": {
+   "require_fields": [
+    "instruction"
+   ]
+  }
+ }
+]
